@@ -24,4 +24,4 @@ list).
 
 ## What Doesn't Work
 
-I haven't yet figured out how to query the power factor, apparent power usage (VA), or actual power usage (watts) on the AC input side.  Theoretically, with all the other sensor information I have, I should only need two of these readings to extrapolate the third.
+I haven't yet figured out how to query the power factor, apparent power usage (volt-amperes), or actual power usage (watts) on the AC input side.  Theoretically, with all the other sensor information I have, I should only need two of these readings to extrapolate the third.
