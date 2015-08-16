@@ -2,6 +2,8 @@
 
 This project is intended to provide support for the monitoring and control logic embedded in some [Enermax](http://www.enermax.com/) power supplies (notably the Enermax DigiFanless 550W).  The initial development includes a user-space proof-of-concept utility based on the cross-platform [libhidapi](http://www.signal11.us/oss/hidapi/) library, plus an experimental Linux kernel driver to tie the ZDPMS support into the `hwmon` subsystem used by [lm-sensors](http://lm-sensors.org/).  If Enermax uses similar ZDPMS controller technology in other power supplies, support for these other power supplies may be included in the future.
 
+Note that this driver is NOT maintained by Enermax or any of its subsidiaries.  I'm not affiliated with Enermax; I just bought one of their power supplies.  The name "Enermax" (and possibly "DigiFanless" and "ZDPMS") are trademark Enermax Inc.
+
 ## What Works
 
 The userland `zdpms-config` utility is *apparently* able to query and correctly interpret all DC rail sensors and temperature sensors on the DigiFanless 550W, plus the AC input voltage and the model-number string.  It can also configure the 12V rails for single-rail or dual-rail operation with the correct command-line options.
